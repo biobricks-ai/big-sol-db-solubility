@@ -1,0 +1,14 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "BigSolDB 2.0: Solubility Dataset of Organic Compounds",
+  "url": "https://zenodo.org/records/15094979",
+  "contentUrl": "https://zenodo.org/api/records/15094979/files/BigSolDBv2.0.csv/content",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Sorkun, M. C. (2025). BigSolDB 2.0: Solubility Dataset of Organic Compounds [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15094979"
+}

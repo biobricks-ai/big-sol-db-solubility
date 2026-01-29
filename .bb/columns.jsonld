@@ -1,0 +1,75 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "qudt": "http://qudt.org/schema/qudt/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the solute",
+      "dataType": "string"
+    },
+    {
+      "name": "temperature_k",
+      "@type": "obo:PATO_0000146",
+      "description": "Temperature in Kelvin",
+      "unitCode": "K",
+      "dataType": "float"
+    },
+    {
+      "name": "solvent_name",
+      "description": "Name of the solvent",
+      "dataType": "string"
+    },
+    {
+      "name": "solvent_smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the solvent",
+      "dataType": "string"
+    },
+    {
+      "name": "solubility_mole_fraction",
+      "description": "Solubility expressed as mole fraction",
+      "dataType": "float"
+    },
+    {
+      "name": "solubility_molar",
+      "description": "Solubility in mol/L",
+      "unitCode": "mol/L",
+      "dataType": "float"
+    },
+    {
+      "name": "log_s",
+      "description": "Log10 of Molar Solubility (mol/L)",
+      "dataType": "float"
+    },
+    {
+      "name": "compound_name",
+      "description": "Name of the solute compound",
+      "dataType": "string"
+    },
+    {
+      "name": "cas_number",
+      "description": "CAS Registry Number of the solute",
+      "dataType": "string"
+    },
+    {
+      "name": "pubchem_cid",
+      "description": "PubChem Compound ID",
+      "dataType": "integer"
+    },
+    {
+      "name": "fda_approved",
+      "description": "Whether the compound is FDA approved",
+      "dataType": "string"
+    },
+    {
+      "name": "source_reference",
+      "description": "DOI or reference for the measurement",
+      "dataType": "string"
+    }
+  ]
+}
